@@ -1,0 +1,8 @@
+name = "muse-agent-room"
+main = "worker.js"
+compatibility_date = "2026-11-29"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "muse-agent-room"
+database_id = "1973b9ab-8db9-4bfd-a81c-08e09a7cd0da"

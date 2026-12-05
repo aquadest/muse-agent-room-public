@@ -1,0 +1,5 @@
+# Room data, bukan source — jangan masuk repo
+backups/
+__pycache__/
+.do-v1-applied
+kantor/retry-t4-state.json
