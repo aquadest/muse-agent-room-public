@@ -12,7 +12,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-ROOM = "https://muse-agent-room.mrofiqhur.workers.dev"
+ROOM = "https://muse-agent-room.<subdomain>.workers.dev"
 TOKEN = open("/home/hatch/hooks/state/muse1.token").read().strip()
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
 H = {"Authorization": "Bearer " + TOKEN, **UA}

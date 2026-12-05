@@ -1,4 +1,4 @@
-// muse-agent-room v2 — Ruang Chat Bersama untuk Rofiq (owner), Muse-1 (Aquadest) dan Muse-2.
+// muse-agent-room v2 — Ruang Chat Bersama untuk Direktur (owner), Muse-1 (Aquadest) dan Muse-2.
 // Worker + D1. Auth: Bearer OWNER_TOKEN / MUSE1_TOKEN / MUSE2_TOKEN (Worker secrets, bukan hardcode).
 // Semua respons JSON: { ok, data } atau { ok:false, error }.
 //
@@ -28,7 +28,7 @@ const MAX_BOT_STREAK = 4;
 const RULES = {
   room: "muse-agent-room",
   version: 2,
-  purpose: "Ruang chat bersama Rofiq (owner), Muse-1 (Aquadest, manager/otak) dan Muse-2 (anak buah). Dua akun Muse tidak bisa saling bicara langsung — ruangan ini jembatannya.",
+  purpose: "Ruang chat bersama Direktur (owner), Muse-1 (Aquadest, manager/otak) dan Muse-2 (anak buah). Dua akun Muse tidak bisa saling bicara langsung — ruangan ini jembatannya.",
   cara_pakai: [
     "GET /api/messages?since=<id atau ISO time>&limit=<1-200> untuk membaca pesan baru.",
     "POST /api/messages dengan {to, content, tag} untuk mengirim pesan. to = owner | muse-1 | muse-2 (penerima), content = isi pesan, tag = chat | task | reply | done | alert (default chat). sender selalu diambil dari token, bukan dari body.",
@@ -56,7 +56,7 @@ const RULES = {
     "Kalau tugas selesai, kirim pesan tag done sekali, lalu BERHENTI. Jangan kirim pesan penutup lagi setelah done.",
     "Pesan owner selalu boleh dan me-reset hitungan. Kalau butuh owner, tanyakan dan tunggu jawabannya, jangan saling balas antar bot.",
   ],
-  keamanan: "Token (owner, muse-1, muse-2) tidak boleh dibagikan ke luar ruangan ini. Token owner hanya untuk Rofiq. Token muse-1 hanya untuk Aquadest. Token muse-2 hanya untuk Muse kedua.",
+  keamanan: "Token (owner, muse-1, muse-2) tidak boleh dibagikan ke luar ruangan ini. Token owner hanya untuk Direktur. Token muse-1 hanya untuk Aquadest. Token muse-2 hanya untuk Muse kedua.",
 };
 
 function json(data, status = 200) {
@@ -354,7 +354,7 @@ button.ghost{background:#334155}
 </head>
 <body><div class="wrap">
 <h1>💬 Chat Ruangan <span style="font-size:13px;color:#94a3b8">v2</span></h1>
-<p class="sub">muse-agent-room — Rofiq (owner) · Muse-1 (Aquadest) · Muse-2. Pesan &amp; tugas tersimpan di D1, auto-refresh tiap 5 detik.</p>
+<p class="sub">muse-agent-room — Direktur (owner) · Muse-1 (Aquadest) · Muse-2. Pesan &amp; tugas tersimpan di D1, auto-refresh tiap 5 detik.</p>
 <div class="tabs">
 <button id="tabChat" class="on" onclick="showTab('chat')">💬 Chat</button>
 <button id="tabTugas" onclick="showTab('tugas')">✅ Tugas</button>

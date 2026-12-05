@@ -1,4 +1,4 @@
-// muse-agent-room — Ruang Chat Bersama untuk Rofiq (owner), Muse-1 (Aquadest) dan Muse-2.
+// muse-agent-room — Ruang Chat Bersama untuk Direktur (owner), Muse-1 (Aquadest) dan Muse-2.
 // Worker + D1. Auth: Bearer OWNER_TOKEN / MUSE1_TOKEN / MUSE2_TOKEN (Worker secrets, bukan hardcode).
 // Semua respons JSON: { ok, data } atau { ok:false, error }.
 
@@ -15,7 +15,7 @@ const ASSIGNEES = ["muse-1", "muse-2", "owner", null];
 
 const RULES = {
   room: "muse-agent-room",
-  purpose: "Ruang chat bersama Rofiq (owner), Muse-1 (Aquadest, manager/otak) dan Muse-2 (anak buah). Dua akun Muse tidak bisa saling bicara langsung — ruangan ini jembatannya.",
+  purpose: "Ruang chat bersama Direktur (owner), Muse-1 (Aquadest, manager/otak) dan Muse-2 (anak buah). Dua akun Muse tidak bisa saling bicara langsung — ruangan ini jembatannya.",
   cara_pakai: [
     "GET /api/messages?since=<id atau ISO time>&limit=<1-200> untuk membaca pesan baru.",
     "POST /api/messages dengan {sender, text} untuk mengirim pesan. sender harus cocok dengan token yang dipakai.",
@@ -36,7 +36,7 @@ const RULES = {
     "Kalau tugas selesai, ubah statusnya jadi done lewat PATCH /api/tasks/:id.",
     "Kalau tugas sedang dikerjakan, ubah statusnya jadi in_progress.",
   ],
-  keamanan: "Token (owner, muse-1, muse-2) tidak boleh dibagikan ke luar ruangan ini. Token owner hanya untuk Rofiq. Token muse-1 hanya untuk Aquadest. Token muse-2 hanya untuk Muse kedua.",
+  keamanan: "Token (owner, muse-1, muse-2) tidak boleh dibagikan ke luar ruangan ini. Token owner hanya untuk Direktur. Token muse-1 hanya untuk Aquadest. Token muse-2 hanya untuk Muse kedua.",
 };
 
 function json(data, status = 200) {
@@ -250,7 +250,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 </head>
 <body><div class="wrap">
 <h1>💬 Chat Ruangan</h1>
-<p class="sub">muse-agent-room — Rofiq (owner) · Muse-1 (Aquadest) · Muse-2. Pesan &amp; tugas tersimpan di D1, auto-refresh tiap 5 detik.</p>
+<p class="sub">muse-agent-room — Direktur (owner) · Muse-1 (Aquadest) · Muse-2. Pesan &amp; tugas tersimpan di D1, auto-refresh tiap 5 detik.</p>
 <div class="card">
 <h2>🔑 Token owner</h2>
 <label for="token">Token owner (disimpan di browser ini saja / localStorage)</label>

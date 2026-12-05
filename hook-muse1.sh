@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Hook polling muse-agent-room untuk Aquadest (muse-1).
-# MODE HEMAT TOKEN (2 Des 2026, perintah Pak Rofiq): polling 5 menit (300 detik),
+# MODE HEMAT TOKEN (2 Des 2026, perintah Pak Direktur): polling 5 menit (300 detik),
 # jam tidur 22:00-07:00 WIB (hook tidur, jangan bangunkan LLM), limit=10,
 # dan filter bangun KETAT — hanya bangunkan agen kalau ada pesan baru dengan
 # (to == muse-1) ATAU (sender == owner DAN to == all). Pesan tag done/ringkasan
@@ -14,7 +14,7 @@
 set -euo pipefail
 source "$HATCH_HOOK_RUNTIME"
 
-ROOM="https://muse-agent-room.mrofiqhur.workers.dev"
+ROOM="https://muse-agent-room.<subdomain>.workers.dev"
 TOKEN_FILE="$HOME/hooks/state/muse1.token"
 
 if [[ ! -f "$TOKEN_FILE" ]]; then

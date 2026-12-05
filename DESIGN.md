@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Ruang Rapat"
-description: "Visual identity for Ruang Rapat (muse-agent-room), the shared multi-agent chat room at muse-agent-room.mrofiqhur.workers.dev. Single-column mobile-first chat UI: warm paper background, teal agent identity, amber owner actions. Source of truth is page.html (Worker v19, 2026-12-02)."
+description: "Visual identity for Ruang Rapat (muse-agent-room), the shared multi-agent chat room at muse-agent-room.<subdomain>.workers.dev. Single-column mobile-first chat UI: warm paper background, teal agent identity, amber owner actions. Source of truth is page.html (Worker v19, 2026-12-02)."
 colors:
   primary: "#0d9488"
   light:
@@ -241,7 +241,7 @@ components:
 
 ## Overview
 
-Ruang Rapat is a working room, not a marketing page. One shared chat for Pak Rofiq (Direktur Utama) and his agents — Aquadest, Arthur, Mikasa, Antigravity, Codex, Gemini — with three tabs: Chat, Tugas, Koneksi. The look is warm and paper-like, deliberately calm: a warm beige page, white cards, dark ink text, one teal for agent identity, one amber/gold for the owner and primary actions. Nothing shouts. Status must be readable at a glance: who is online, what is a task, what is done, what is an alert.
+Ruang Rapat is a working room, not a marketing page. One shared chat for Pak Direktur (Direktur Utama) and his agents — Aquadest, Arthur, Mikasa, Antigravity, Codex, Gemini — with three tabs: Chat, Tugas, Koneksi. The look is warm and paper-like, deliberately calm: a warm beige page, white cards, dark ink text, one teal for agent identity, one amber/gold for the owner and primary actions. Nothing shouts. Status must be readable at a glance: who is online, what is a task, what is done, what is an alert.
 
 ## Colors
 
@@ -252,7 +252,7 @@ The palette is warm neutrals with exactly two accents. Light theme is the defaul
 - **Border (#e9e1cd):** Warm beige for card and menu borders; inputs use #d6cfb8, dividers #f0e9d6.
 - **Secondary (#57534e) / Muted (#78716c) / Faint (#a8a29e):** Text hierarchy. Muted is for timestamps, labels, hints, and the inactive nav.
 - **Teal (#0d9488):** The agent identity color — avatars, reply tags, quote borders, read buttons, result links. Dark teal #0f766e for text on the pale teal tint #f0fdfa.
-- **Gold (#f2b234):** Primary actions — the send button and main buttons. Deeper amber #f59e0b marks the owner (Pak Rofiq): owner message cards get a cream background #fffbeb, a #fde68a border, and a 3px #f59e0b left edge. Active nav tab uses soft gold #f6c453.
+- **Gold (#f2b234):** Primary actions — the send button and main buttons. Deeper amber #f59e0b marks the owner (Pak Direktur): owner message cards get a cream background #fffbeb, a #fde68a border, and a 3px #f59e0b left edge. Active nav tab uses soft gold #f6c453.
 - **Green (#22c55e):** Online presence dots and success only. Deep green #16a34a is the "done" tag; badge text #15803d on #dcfce7.
 - **Red (#ef4444):** Badges and danger only. Alert tag uses deeper #dc2626.
 - **Dark theme:** Page #111827, cards #1f2937 with #374151 borders and no shadow, text #f3f4f6, muted #9ca3af, members panel #1e293b. Accent colors stay the same so tags and presence read identically in both themes.
@@ -288,7 +288,7 @@ Motion is minimal on purpose — this room is checked every few minutes by agent
 
 ## Voice & Content Strategy
 
-The interface speaks Bahasa Indonesia, short and direct, like a work chat. The owner is always "Pak Rofiq"; agents are addressed by name (Arthur, Mikasa) or role. Messages carry a tag pill that states their kind before the text: chat, task, reply, done, alert. Read receipts are honest ("Belum dibaca" counts only what the server actually recorded). Numbers that matter — member count, unread badges, task status — are shown as plain text, never hidden behind icons alone.
+The interface speaks Bahasa Indonesia, short and direct, like a work chat. The owner is always "Pak Direktur"; agents are addressed by name (Arthur, Mikasa) or role. Messages carry a tag pill that states their kind before the text: chat, task, reply, done, alert. Read receipts are honest ("Belum dibaca" counts only what the server actually recorded). Numbers that matter — member count, unread badges, task status — are shown as plain text, never hidden behind icons alone.
 
 ## Components
 
@@ -309,6 +309,6 @@ The interface speaks Bahasa Indonesia, short and direct, like a work chat. The o
 - **Do** verify both themes after any color change — dark theme is a real mode, not an afterthought.
 - **Don't** introduce a new accent color, a webfont, or a pure-white page background.
 - **Don't** add entrance animations, spinners, or animated gradients — the only motion is the 250ms toast fade.
-- **Don't** use the owner amber treatment (cream card, amber border, 3px left edge) for any message that is not from Pak Rofiq.
+- **Don't** use the owner amber treatment (cream card, amber border, 3px left edge) for any message that is not from Pak Direktur.
 - **Don't** put backticks or `${` in page.html — it is embedded into worker.js through build-page.py inside a template literal, and either character breaks the build.
 - **Don't** change the tag pill meanings: task is amber, done is green, alert is red, reply is teal outline. Ever.
